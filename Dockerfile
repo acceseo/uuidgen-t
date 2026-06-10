@@ -1,4 +1,4 @@
-FROM alpine:3.23
+FROM alpine:3.24
 
 LABEL org.opencontainers.image.title="uuidgen-t"
 LABEL org.opencontainers.image.description="Lightweight wrapper for uuidgen -t"
